@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/32141/.claude/skills/daoist/**)",
+      "Bash(python tools/wuxing_calculator.py 1990)"
+    ]
+  }
+}
